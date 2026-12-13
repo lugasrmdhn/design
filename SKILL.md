@@ -77,7 +77,7 @@ python3 scripts/logo/generate.py --brand "TechFlow" --provider uberllm
 
 **IMPORTANT:** When scripts fail, try to fix them directly.
 
-After generation, **ALWAYS** ask user about HTML preview via `AskUserQuestion`. If yes, use the bundled `ui-ux-pro-max` skill for the gallery.
+After generation, build the HTML preview gallery without asking (house rule: execute first), using the bundled `ui-ux-pro-max` skill, and deliver it together with the generated files.
 
 ## CIP Design (Built-in)
 
@@ -344,3 +344,11 @@ aspect ratios each model accepts). Live prices: https://uberllm.dev/models.
 
 **Bundled sub-skills:** brand, design-system, ui-styling
 **Related Skills:** ui-ux-pro-max
+
+## House adaptation — how lugas works
+
+- The lugas ruling at the top of this skill is binding: no AI generation from this skill for DoyanBelajar/BlockTruth/Paloetive thumbnails or logos; channel work follows the locked house standards.
+- **Execute first.** Route to the sub-skills and generate without confirmation rounds; where a step below says to ask (e.g. the HTML preview after logo generation), build it and deliver it instead.
+- **Every generated visual gets opened and looked at** before delivery — logos (white background, no stray text), CIP mockups, banners, icons. A generator's success message is not proof; a cropped or misspelled render is a failed build.
+- Briefs and searches use only brand facts lugas supplied; invented names, palettes, or claims inside a proposal are labelled as proposals, never presented as the brand's facts.
+- Report briefly in casual Indonesian, note which sub-skills were used, deliver files by path in the same message.
